@@ -97,7 +97,7 @@ Example plot:
 ## How to Cite
 If you use this code or data, please cite the following paper:
 
-https://doi.org/10.48550/arXiv.2411.19875
+[https://doi.org/10.48550/arXiv.2411.19875](https://doi.org/10.1016/j.acags.2025.100316)
 
 ## Acknowledgments
 Tapan Mukerji, A., Koeshidayatullah, and SanLinn I. Kaka for their support and guidance throughout this project.
