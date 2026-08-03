@@ -85,7 +85,8 @@ EGANs outperform GMM across all four log curves on the North Sea Dutch dataset:
 | Sonic Travel Time (DT)| 0.70 / 0.79 | 0.56 / 0.71 |
 | Neutron Porosity (NPHI)| 0.53 / 0.68 | 0.47 / 0.61 |
 | Bulk Density (RHOB)   | 0.52 / 0.67 | 0.50 / 0.65 |
-Example plot: ![GR anomaly detection](Figures/gr_contour.png)
+Example plot: 
+![GR anomaly detection](Figures/gr_contour.png)
 
 ## References
 
