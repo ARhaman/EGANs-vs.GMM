@@ -16,15 +16,16 @@ This project explores and demonstrates the efficacy of **EGANs** for detecting a
 ---
 
 ## Repository Structure
-├── Dataset
-│   ├── Original dataset/
-│   ├── Test/
-│   └── Train/
-├── Figures/
-├── GMM and GAN CODES/
-├── GMM Results/
-├── GAN Results/
-└── README.md
+```
+Dataset/
+├── Original dataset/
+├── Train/
+└── Test/
+Figures/
+GMM and GAN CODES/
+GMM Results/
+GAN Results/
+```
 
 
 ### Dataset Folder:
@@ -45,7 +46,7 @@ To replicate the results or run the code locally, follow these instructions.
 ### Prerequisites
 
 Make sure you have Python installed along with the following libraries:
-
+f
 - NumPy
 - Pandas
 - Scikit-learn
@@ -60,8 +61,8 @@ pip install numpy pandas scikit-learn matplotlib
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/ARhaman/EGANs-and-GMM-for-Anomaly-Detection-in-Well-Logs.git
-   cd EGANs-and-GMM-for-Anomaly-Detection-in-Well-Logs
+   git clone https://github.com/ARhaman/EGANs-vs.GMM.git
+cd EGANs-vs.GMM
 
 
 ## Prepare the dataset:
@@ -74,12 +75,17 @@ You can also run Python scripts for model evaluation and anomaly detection.
 Check Results:
 Visualizations of the anomaly detection results are stored in the Figures/ folder.
 The results include contour plots for each of the well logs.
-##  Results
-The following figures are generated during the analysis:
+## Results
 
-Gamma Ray (GR) Contour Plots: Visualizations for both training and testing data, highlighting anomalies detected by the models.
-DT, RHOB, and NPHI Plots: Similar visualizations for other well logs show how well the models detect anomalies.
-Example plot:
+EGANs outperform GMM across all four log curves on the North Sea Dutch dataset:
+
+| Log curve | EGANs (Precision / F1) | GMM (Precision / F1) |
+|---|---|---|
+| Gamma Ray (GR)        | 0.62 / 0.76 | 0.38 / 0.54 |
+| Sonic Travel Time (DT)| 0.70 / 0.79 | 0.56 / 0.71 |
+| Neutron Porosity (NPHI)| 0.53 / 0.68 | 0.47 / 0.61 |
+| Bulk Density (RHOB)   | 0.52 / 0.67 | 0.50 / 0.65 |
+Example plot: ![GR anomaly detection](Figures/gr_contour.png)
 
 ## References
 
@@ -95,9 +101,25 @@ Example plot:
 
 
 ## How to Cite
-If you use this code or data, please cite the following paper:
 
-[(https://doi.org/10.1016/j.acags.2025.100316)]
+If you use this code or data, please cite:
+
+> Al-Fakih, A., Koeshidayatullah, A., Mukerji, T., & Kaka, S. I. (2026).
+> Enhanced anomaly detection in well log data through the application of ensemble GANs.
+> *Applied Computing and Geosciences*, 29, 100316.
+> https://doi.org/10.1016/j.acags.2025.100316
+
+```bibtex
+@article{alfakih2026egans,
+  title   = {Enhanced anomaly detection in well log data through the application of ensemble GANs},
+  author  = {Al-Fakih, Abdulrahman and Koeshidayatullah, Ardiansyah and Mukerji, Tapan and Kaka, SanLinn I.},
+  journal = {Applied Computing and Geosciences},
+  volume  = {29},
+  pages   = {100316},
+  year    = {2026},
+  doi     = {10.1016/j.acags.2025.100316}
+}
+```
 
 ## Acknowledgments
 Tapan Mukerji, A., Koeshidayatullah, and SanLinn I. Kaka for their support and guidance throughout this project.
@@ -106,3 +128,35 @@ The Python community and contributors to the libraries used in this project.
 ## Contact
 If you have any questions, feel free to contact me at:
 Email: alja2014ser@gmail.com
+
+
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+authors:
+  - family-names: Al-Fakih
+    given-names: Abdulrahman
+    orcid: "https://orcid.org/0000-0001-7583-768X"
+  - family-names: Koeshidayatullah
+    given-names: Ardiansyah
+  - family-names: Mukerji
+    given-names: Tapan
+  - family-names: Kaka
+    given-names: SanLinn I.
+title: "EGANs vs GMM for Well Log Anomaly Detection"
+preferred-citation:
+  type: article
+  title: "Enhanced anomaly detection in well log data through the application of ensemble GANs"
+  journal: "Applied Computing and Geosciences"
+  volume: 29
+  start: 100316
+  year: 2026
+  doi: "10.1016/j.acags.2025.100316"
+  authors:
+    - family-names: Al-Fakih
+      given-names: Abdulrahman
+    - family-names: Koeshidayatullah
+      given-names: Ardiansyah
+    - family-names: Mukerji
+      given-names: Tapan
+    - family-names: Kaka
+      given-names: SanLinn I.
